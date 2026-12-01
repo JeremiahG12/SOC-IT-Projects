@@ -11,7 +11,7 @@ Hands on cybersecurity and IT work covering incident response, SIEM detection, g
  |:------- |:----: | :--------------: |
  | [SnowBe-Security-Plan](SnowBe-Security-Plan.pdf) | GRC | NIST 800-53, RMF, PCIDSS, GDPR |
  | [Incident Response: Phishing -> DCSync](https://github.com/JeremiahG12/SOC-IT-Projects/blob/main/Incident%20Response%20Projects/Incident-Response-DCSync.pdf) | DFIR/Detection | Splunk, MITRE ATT&CK |
- | [Incident Response: Supply Chain Compromise Splunk Lab](Incident-Response-Supply-Chain-Compromise.pdf) | SIEM/Threat Hunting | Splunk, Windows Event Logs, Sysmon | 
+ | [Incident Response: Supply Chain Compromise Splunk Lab](https://github.com/JeremiahG12/SOC-IT-Projects/blob/main/Incident%20Response%20Projects/Incident-Response-Supply-Chain-Compromise.pdf) | SIEM/Threat Hunting | Splunk, Windows Event Logs, Sysmon | 
  | Home Server | Network Security/Infrastructure | OPNsense, TrueNAS, Cloudflared Tunnel |
  | Data analytics- CBB | Automation/Data Analytics | PowerBi, PowerApps, Sharepoint, SQL Server | 
  | Data analytics- Delta Air Lines | Automation/Data Analytics | PowerBi, PowerApps, Sharepoint, Hyperion | 
@@ -31,10 +31,10 @@ An Incident response report following an attack chain from initial phishing emai
 
 Skills Shown: Log analysis, attack-chain reconstruction, detection engineering, IR reporting 📄[View Full Report](https://github.com/JeremiahG12/SOC-IT-Projects/blob/main/Incident%20Response%20Projects/Incident-Response-DCSync.pdf)
 
- # [Incident Response: Supply Chain Compromise Splunk Lab](Incident-Response-Supply-Chain-Compromise.pdf)
+ # [Incident Response: Supply Chain Compromise Splunk Lab](https://github.com/JeremiahG12/SOC-IT-Projects/blob/main/Incident%20Response%20Projects/Incident-Response-Supply-Chain-Compromise.pdf)
 Splunk and Sysmon investigation of a multi-host intrusion: a malicious npm package led to credential theft, WinRM lateral movement, a poisoned Jenkins build, and SYSTEM-level persistence on a production server. Includes timeline, IOCs, MITRE ATT&CK mapping and SPL queries.
 
-Skills Shown: SPL, threat hunting, Windows logging 📄 [View Full Report](Incident-Response-Supply-Chain-Compromise.pdf)
+Skills Shown: SPL, threat hunting, Windows logging 📄 [View Full Report](https://github.com/JeremiahG12/SOC-IT-Projects/blob/main/Incident%20Response%20Projects/Incident-Response-Supply-Chain-Compromise.pdf)
 
  # Home Server
 Segmented home network with dedicated firewall, managed switch, VLANS, and TrueNAS server. Running Virtual machines for Splunk, Immich instance for photo hosting, Jellyfin for media streaming.
