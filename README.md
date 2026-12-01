@@ -1,4 +1,4 @@
-*Security Operations and IT Portfolio- Jeremiah Green*
+***Security Operations and IT Portfolio- Jeremiah Green***
 
 Hands on cybersecurity and IT work covering incident response, SIEM detection, governance/risk/compliance (GRC), and infrastructure. 
 **Credentials** 
