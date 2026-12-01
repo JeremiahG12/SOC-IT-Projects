@@ -18,11 +18,11 @@ Hands on cybersecurity and IT work covering incident response, SIEM detection, g
  
 # Descriptions
 
- # [SnowBe-Security-Plan](SnowBe-Security-Plan.pdf) 
+ # [SnowBe-Security-Plan](https://github.com/JeremiahG12/SOC-IT-Projects/blob/main/Capstone/SnowBe-Security-Plan.pdf)
 co-led a team of 5 to build a security program for SnowBe Online, a fictional e-commerce company: a security plan template, policies, and compensating controls mapped to NIST SP 800-53 / RMF, with PCI DSS and GDPR    compliance requirements. 
 
  Skills Shown: Risk assessment, control selection, policy writing, compliance mapping.
- 📄[View Full Report](SnowBe-Security-Plan.pdf)
+ 📄[View Full Report](https://github.com/JeremiahG12/SOC-IT-Projects/blob/main/Capstone/SnowBe-Security-Plan.pdf)
  
 
  # [Incident Response: Phishing -> DCSync](https://github.com/JeremiahG12/SOC-IT-Projects/blob/main/Incident%20Response%20Projects/Incident-Response-DCSync.pdf)
