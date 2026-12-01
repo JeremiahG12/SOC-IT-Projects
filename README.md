@@ -18,7 +18,7 @@ Hands on cybersecurity and IT work covering incident response, SIEM detection, g
  | Data analytics- CBB | Automation/Data Analytics | PowerBi, PowerApps, Sharepoint, SQL Server | 
  | Data analytics- Delta Air Lines | Automation/Data Analytics | PowerBi, PowerApps, Sharepoint, Hyperion | 
  
-# Descriptions
+# Project Descriptions
 
  # [SnowBe-Security-Plan](https://github.com/JeremiahG12/SOC-IT-Projects/blob/main/Capstone/SnowBe-Security-Plan.pdf)
 co-led a team of 5 to build a security program for SnowBe Online, a fictional e-commerce company: a security plan template, policies, and compensating controls mapped to NIST SP 800-53 / RMF, with PCI DSS and GDPR    compliance requirements. 
