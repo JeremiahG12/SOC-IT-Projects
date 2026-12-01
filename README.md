@@ -15,7 +15,7 @@ Hands on cybersecurity and IT work covering incident response, SIEM detection, g
  | [Incident Response: Phishing -> DCSync](https://github.com/JeremiahG12/SOC-IT-Projects/blob/main/Incident%20Response%20Projects/Incident-Response-DCSync.pdf) | DFIR/Detection | Splunk, MITRE ATT&CK |
  | [Incident Response: Supply Chain Compromise Splunk Lab](https://github.com/JeremiahG12/SOC-IT-Projects/blob/main/Incident%20Response%20Projects/Incident-Response-Supply-Chain-Compromise.pdf) | SIEM/Threat Hunting | Splunk, Windows Event Logs, Sysmon | 
  | [Home Server](https://github.com/JeremiahG12/SOC-IT-Projects/blob/main/HomeServer/README.md) | Network Security/Infrastructure | OPNsense, TrueNAS, Cloudflared Tunnel |
- | [Data analytics- CBB]() | Automation/Data Analytics | PowerBi, PowerApps, Sharepoint, SQL Server | 
+ | [Data analytics- CBB](CBB-Data Projects) | Automation/Data Analytics | PowerBi, PowerApps, Sharepoint, SQL Server | 
  | Data analytics- Delta Air Lines | Automation/Data Analytics | PowerBi, PowerApps, Sharepoint, Hyperion | 
  
 # Project Descriptions
