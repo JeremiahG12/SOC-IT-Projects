@@ -31,7 +31,7 @@ An Incident response report following an attack chain from initial phishing emai
 Skills Shown: Log analysis, attack-chain reconstruction, detection engineering, IR reporting 📄[View Full Report](Incident-Response-DCSync.pdf)
 
  # [Incident Response: Supply Chain Compromise Splunk Lab](Incident-Response-Supply-Chain-Compromise.pdf)
-Investigations built on Windows event logs: event-code inventory, process chaining by processGuid, and SPL searches for suspicious activity.
+Splunk and Sysmon investigation of a multi-host intrusion: a malicious npm package led to credential theft, WinRM lateral movement, a poisoned Jenkins build, and SYSTEM-level persistence on a production server. Includes timeline, IOCs, MITRE ATT&CK mapping and SPL queries.
 
 Skills Shown: SPL, threat hunting, Windows logging 📄 [View Full Report](Incident-Response-Supply-Chain-Compromise.pdf)
 
