@@ -24,11 +24,11 @@ co-led a team of 5 to build a security program for SnowBe Online, a fictional e-
  📄[View Full Report](SnowBe-Security-Plan.pdf)
  
 
- # Incident Response: Phishing -> DCSync 
+ #[Incident Response: Phishing -> DCSync](Incident-Response-DCSync.pdf)
 
 An Incident response report following an attack chain from initial phishing email to credential theft via DCSync against an Active Directory. Includes a timeline, MITRE ATT&CK mapping, defanged IOCs, and Splunk detection logic.
 
-Skills Shown: Log analysis, attack-chain reconstruction, detection engineering, IR reporting
+Skills Shown: Log analysis, attack-chain reconstruction, detection engineering, IR reporting 📄[View Full Report](Incident-Response-DCSync.pdf)
 
  # Splunk SOC Lab
 Investigations built on Windows event logs: event-code inventory, process chaining by processGuid, and SPL searches for suspicious activity.
