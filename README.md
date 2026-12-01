@@ -46,7 +46,7 @@ Skills Shown: Firewall & VLAN configuration, selfhosting, network segmentatiom �
 # [Cornerstone Building Brands-End of Line Inspection application(PowerApp)](https://github.com/JeremiahG12/SOC-IT-Projects/blob/main/CBB-Data%20Projects/EOL%20Case%20Study.pdf)
 Developed and tested a PowerApp designed to collect Defect data from end of line inspectors. Implemented across 5 different plants. Connected to SharePoint to store data in a head/session format, Used PowerBi to visulize defect data and drive root cause analysis leading to a decrease in Cost of Poor Quality. I was also the sole administrator providing access to the solution to over 30 people different users. Configuring, and managing user access based on roles. This led to the funding and development of a more robust business application using Apache server  to store data and a react based web application to collect data. 
 
-Skills Shown: Power BI, PowerApps development, Data Architecture Design, User Administration, Data Visualization, Leadership Presentations 📄[View Full Project and Case Study]()
+Skills Shown: Power BI, PowerApps development, Data Architecture Design, User Administration, Data Visualization, Leadership Presentations 📄[View Full Project and Case Study](https://github.com/JeremiahG12/SOC-IT-Projects/blob/main/CBB-Data%20Projects/EOL%20Case%20Study.pdf)
 
  
 
