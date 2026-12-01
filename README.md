@@ -11,7 +11,7 @@ Hands on cybersecurity and IT work covering incident response, SIEM detection, g
  |:------- |:----: | :--------------: |
  | [SnowBe-Security-Plan](SnowBe-Security-Plan.pdf) | GRC | NIST 800-53, RMF, PCIDSS, GDPR |
  | [Incident Response: Phishing -> DCSync](Incident-Response-DCSync.pdf) | DFIR/Detection | Splunk, MITRE ATT&CK |
- | Splunk SOC Lab | SIEM/Threat Hunting | Splunk, Windows Event Logs, Sysmon | 
+ | [Incident Response: Supply Chain Compromise Splunk Lab]() | SIEM/Threat Hunting | Splunk, Windows Event Logs, Sysmon | 
  | Home Server | Network Security/Infrastructure | OPNsense, TrueNAS, Cloudflared Tunnel |
  | Work Projects- CBB & Delta | Automation/Data Analytics | PowerBi, PowerApps, Sharepoint, SQL Server | 
  
@@ -30,10 +30,10 @@ An Incident response report following an attack chain from initial phishing emai
 
 Skills Shown: Log analysis, attack-chain reconstruction, detection engineering, IR reporting 📄[View Full Report](Incident-Response-DCSync.pdf)
 
- # Splunk SOC Lab
+ # [Incident Response: Supply Chain Compromise Splunk Lab]()
 Investigations built on Windows event logs: event-code inventory, process chaining by processGuid, and SPL searches for suspicious activity.
 
-Skills Shown: SPL, threat hunting, Windows logging
+Skills Shown: SPL, threat hunting, Windows logging  [View Full Report]()
 
  # Home Server
 Segmented home network with dedicated firewall, managed switch, VLANS, and TrueNAS server. Running Virtual machines for Splunk, Immich instance for photo hosting, Jellyfin for media streaming.
