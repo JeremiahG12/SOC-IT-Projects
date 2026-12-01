@@ -10,7 +10,7 @@ Hands on cybersecurity and IT work covering incident response, SIEM detection, g
  | Project | Focus | Tools/Frameworks |
  |:------- |:----: | :--------------: |
  | [SnowBe-Security-Plan](SnowBe-Security-Plan.pdf) | GRC | NIST 800-53, RMF, PCIDSS, GDPR |
- | [Incident Response: Phishing -> DCSync]([Incident_Response_Projects/Incident-Response-DCSync.pdf](https://github.com/JeremiahG12/SOC-IT-Projects/blob/main/Incident%20Response%20Projects/Incident-Response-DCSync.pdf)) | DFIR/Detection | Splunk, MITRE ATT&CK |
+ | [Incident Response: Phishing -> DCSync]([Incident_Response_Projects/Incident-Response-DCSync.pdf](https://github.com/JeremiahG12/SOC-IT-Projects/blob/main/Incident%20Response%20Projects/Incident-Response-DCSync.pdf) | DFIR/Detection | Splunk, MITRE ATT&CK |
  | [Incident Response: Supply Chain Compromise Splunk Lab](Incident-Response-Supply-Chain-Compromise.pdf) | SIEM/Threat Hunting | Splunk, Windows Event Logs, Sysmon | 
  | Home Server | Network Security/Infrastructure | OPNsense, TrueNAS, Cloudflared Tunnel |
  | Data analytics- CBB | Automation/Data Analytics | PowerBi, PowerApps, Sharepoint, SQL Server | 
