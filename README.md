@@ -10,7 +10,7 @@ Hands on cybersecurity and IT work covering incident response, SIEM detection, g
  | Project | Focus | Tools/Frameworks |
  |:------- |:----: | :--------------: |
  | [SnowBe-Security-Plan](SnowBe-Security-Plan.pdf) | GRC | NIST 800-53, RMF, PCIDSS, GDPR |
- | [Incident Response: Phishing -> DCSync](Incident-Response-DCSync.pdf) | DFIR/Detection | Splunk, MITRE ATT&CK |
+ | [Incident Response: Phishing -> DCSync](Incident Response Projects/Incident-Response-DCSync.pdf) | DFIR/Detection | Splunk, MITRE ATT&CK |
  | [Incident Response: Supply Chain Compromise Splunk Lab](Incident-Response-Supply-Chain-Compromise.pdf) | SIEM/Threat Hunting | Splunk, Windows Event Logs, Sysmon | 
  | Home Server | Network Security/Infrastructure | OPNsense, TrueNAS, Cloudflared Tunnel |
  | Data analytics- CBB | Automation/Data Analytics | PowerBi, PowerApps, Sharepoint, SQL Server | 
@@ -25,11 +25,11 @@ co-led a team of 5 to build a security program for SnowBe Online, a fictional e-
  📄[View Full Report](SnowBe-Security-Plan.pdf)
  
 
- # [Incident Response: Phishing -> DCSync](Incident-Response-DCSync.pdf)
+ # [Incident Response: Phishing -> DCSync](Incident Response Projects/Incident-Response-DCSync.pdf)
 
 An Incident response report following an attack chain from initial phishing email to credential theft via DCSync against an Active Directory. Includes a timeline, MITRE ATT&CK mapping, defanged IOCs, and Splunk detection logic.
 
-Skills Shown: Log analysis, attack-chain reconstruction, detection engineering, IR reporting 📄[View Full Report](Incident-Response-DCSync.pdf)
+Skills Shown: Log analysis, attack-chain reconstruction, detection engineering, IR reporting 📄[View Full Report](Incident Response Projects/Incident-Response-DCSync.pdf)
 
  # [Incident Response: Supply Chain Compromise Splunk Lab](Incident-Response-Supply-Chain-Compromise.pdf)
 Splunk and Sysmon investigation of a multi-host intrusion: a malicious npm package led to credential theft, WinRM lateral movement, a poisoned Jenkins build, and SYSTEM-level persistence on a production server. Includes timeline, IOCs, MITRE ATT&CK mapping and SPL queries.
