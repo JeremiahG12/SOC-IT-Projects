@@ -1,6 +1,5 @@
 # Security Operations and IT Portfolio- Jeremiah Green
-Hands on cybersecurity and IT work covering incident response, SIEM detection, governance/risk/compliance (GRC), and infrastructure. Each project folder has its own write-up, artifacts, and lessons learned. 
-
+Hands on cybersecurity and IT work covering incident response, SIEM detection, governance/risk/compliance (GRC), and infrastructure. 
 # Credentials 
 * Blue Team Level 1 (BTL1)- Centri 
 * B.S. Cybersecurity- Full Sail University
