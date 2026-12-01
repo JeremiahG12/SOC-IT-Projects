@@ -25,7 +25,7 @@ co-led a team of 5 to build a security program for SnowBe Online, a fictional e-
  
 
  # Incident Response: Phishing -> DCSync # My Project
-See the [IR Write Up]()
+See the [IR Write Up](CyberRange IR WriteUp)
 
 An Incident response report following an attack chain from initial phishing email to credential theft via DCSync against an Active Directory. Includes a timeline, MITRE ATT&CK mapping, defanged IOCs, and Splunk detection logic.
 
