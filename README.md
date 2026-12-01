@@ -36,10 +36,10 @@ Splunk and Sysmon investigation of a multi-host intrusion: a malicious npm packa
 
 Skills Shown: SPL, threat hunting, Windows logging 📄 [View Full Report](https://github.com/JeremiahG12/SOC-IT-Projects/blob/main/Incident%20Response%20Projects/Incident-Response-Supply-Chain-Compromise.pdf)
 
- # Home Server
+ # [Home Server](https://github.com/JeremiahG12/SOC-IT-Projects/blob/main/HomeServer/README.md)
 Segmented home network with dedicated firewall, managed switch, VLANS, and TrueNAS server. Running Virtual machines for Splunk, Immich instance for photo hosting, Jellyfin for media streaming.
 
-Skills Shown: Firewall & VLAN configuration, selfhosting, network segmentatiom
+Skills Shown: Firewall & VLAN configuration, selfhosting, network segmentatiom 📄[View Full Report](https://github.com/JeremiahG12/SOC-IT-Projects/blob/main/HomeServer/README.md)
 
  
 
