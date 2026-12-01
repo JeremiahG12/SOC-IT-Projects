@@ -13,7 +13,8 @@ Hands on cybersecurity and IT work covering incident response, SIEM detection, g
  | [Incident Response: Phishing -> DCSync](Incident-Response-DCSync.pdf) | DFIR/Detection | Splunk, MITRE ATT&CK |
  | [Incident Response: Supply Chain Compromise Splunk Lab](Incident-Response-Supply-Chain-Compromise.pdf) | SIEM/Threat Hunting | Splunk, Windows Event Logs, Sysmon | 
  | Home Server | Network Security/Infrastructure | OPNsense, TrueNAS, Cloudflared Tunnel |
- | Work Projects- CBB & Delta | Automation/Data Analytics | PowerBi, PowerApps, Sharepoint, SQL Server | 
+ | Data analytics- CBB | Automation/Data Analytics | PowerBi, PowerApps, Sharepoint, SQL Server | 
+ | Data analytics- Delta Air Lines | Automation/Data Analytics | PowerBi, PowerApps, Sharepoint, Hyperion | 
  
 # Descriptions
 
